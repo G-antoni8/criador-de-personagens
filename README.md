@@ -7,14 +7,13 @@ Baseado em [VynoxGames/claude-roblox-blender-skill-uiverse](https://github.com/V
 ## O que precisa
 
 - Windows e placa de vídeo NVIDIA.
-- Espaço em disco: o Hunyuan são 2,5 GB de download, e a pasta de modelos ocupa cerca de 8 GB.
 - Conta Claude com acesso ao [Claude Code](https://claude.com/claude-code).
 
 ## Configuração testada
 
 | Item | Versão que funciona |
 |---|---|
-| Placa de vídeo / RAM | RTX 3060 Laptop 6 GB / 16 GB |
+| Placa de vídeo | RTX 3060 Laptop |
 | Blender | 5.3 |
 | Python | 3.12 |
 | uv | 0.14.0 |
