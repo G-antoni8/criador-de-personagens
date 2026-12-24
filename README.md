@@ -2,7 +2,7 @@
 
 Você manda a imagem de um personagem; o Claude gera o modelo 3D no Blender, separa em peças coloridas e entrega o FBX para o Roblox Studio.
 
-Baseado em [VynoxGames/claude-roblox-blender-skill-uiverse](https://github.com/VynoxGames/claude-roblox-blender-skill-uiverse) (licença MIT, em `skill/LICENSE`), com melhorias: peças por cor, rosto por procedimento, estilos e lista de erros a evitar.
+**Como funciona:** o Hunyuan3D-2 (IA que roda no seu computador) cria a forma básica; o Claude limpa, separa as peças, arruma a malha e exporta um FBX. Créditos no fim da página.
 
 ## O que precisa
 
@@ -97,11 +97,13 @@ No Studio: Assistant → **…** → Manage MCP Servers → **Enable Studio as M
 
 ## Como usar
 
-1. Abra o Blender e conecte.
-2. Abra a pasta do repositório no Claude Code.
-3. Anexe a imagem do personagem e peça:
+1. Prepare uma **folha de referência**: o personagem de frente, lado, costas e 3/4, com a paleta de cores, funciona melhor.
+2. Abra o Blender e conecte.
+3. Abra a pasta do repositório no Claude Code, anexe a folha e peça:
 
-> Crie o personagem <nome> no estilo low poly, seguindo COMO_CRIAR_PERSONAGEM.md.
+> Crie o personagem <nome> no estilo low poly, seguindo COMO_CRIAR_PERSONAGEM.md. Separe em peças por cor e me mostre renders de conferência antes de exportar.
+
+Também dá para chamar a skill direto com `/blender-creature`.
 
 ## Arquivos
 
@@ -112,3 +114,25 @@ No Studio: Assistant → **…** → Manage MCP Servers → **Enable Studio as M
 | `docs/` | erros a evitar, Roblox Studio, exemplos |
 | `scripts/` | ferramentas e exemplos |
 | `skill/` | a skill do Claude |
+
+## Segurança
+
+- São scripts simples em Python e Luau. Pode pedir ao Claude para explicar antes de rodar.
+- A skill trabalha só na coleção `COL_<Nome>` e não mexe no resto da cena do Blender.
+- A geração 3D roda no seu computador.
+
+## Perguntas comuns
+
+- **Funciona em Mac ou Linux?** Este tutorial é para Windows: o pacote do Hunyuan só existe para ele.
+- **Precisa de placa NVIDIA?** Sim, para a parte da IA.
+- **Dá para animar o personagem?** O processo gera modelos parados. Para quem vai fazer esqueleto, a skill tem o modo `quad` (`clean_topology.py`); confira as peças pequenas depois. Não testamos.
+- **Posso usar no meu jogo?** A skill é MIT. O modelo Hunyuan tem licença própria: leia antes de ganhar dinheiro com o jogo.
+
+## Créditos
+
+- **Skill e método originais:** UIverse, no repositório [claude-roblox-blender-skill-uiverse](https://github.com/VynoxGames/claude-roblox-blender-skill-uiverse), licença MIT (cópia em `skill/LICENSE`). [Vídeo](https://youtu.be/GpquhIgPq0g) · [Discord](https://discord.com/invite/FtJFz6UGQX)
+- **Geração 3D:** [Hunyuan3D-2](https://github.com/Tencent/Hunyuan3D-2), da Tencent (Tencent Hunyuan Community License).
+- **Pacote para Windows:** [YanWenKun](https://github.com/YanWenKun/Hunyuan3D-2-WinPortable).
+- **Ligação Claude e Blender:** [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender), de ahujasid.
+- **Modelagem:** [Blender](https://www.blender.org).
+- **Guia em português, estilos e melhorias:** [G-antoni8](https://github.com/G-antoni8), feito com o Claude.
