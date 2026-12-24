@@ -1,0 +1,7 @@
+modelos/
+__pycache__/
+*.blend
+*.blend1
+*.glb
+*.fbx
+.mcp.json
