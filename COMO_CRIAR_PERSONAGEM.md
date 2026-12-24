@@ -5,6 +5,7 @@ Guia GERAL, vale para qualquer jogo e qualquer estilo. Quem for criar um persona
 | Assunto | Onde está |
 |---|---|
 | Visual, nº de triângulos, acabamento | `estilos/<estilo>.md` |
+| Gerar a imagem de referência (prompt com todas as vistas) | `docs/prompt-imagem.md` |
 | Erros que já cometemos (ler antes de separar partes e pintar) | `docs/armadilhas.md` |
 | Importar e pintar no Roblox Studio | `docs/roblox-studio.md` |
 | Personagens prontos, paletas e scripts de exemplo | `docs/exemplos.md` |

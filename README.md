@@ -97,6 +97,8 @@ No Studio: Assistant → **…** → Manage MCP Servers → **Enable Studio as M
 
 ## Como usar
 
+**Não tem a imagem?** Peça ao Claude: *"Quero o prompt para criar a imagem"*. Ele pergunta se é personagem ou objeto e manda o prompt com todos os ângulos ([ver os prompts](docs/prompt-imagem.md)).
+
 1. Prepare uma **folha de referência**: o personagem de frente, lado, costas e 3/4, com a paleta de cores, funciona melhor.
 2. Abra o Blender e conecte.
 3. Abra a pasta do repositório no Claude Code, anexe a folha e peça:

@@ -9,6 +9,9 @@ Ao pedirem um personagem: **leia `COMO_CRIAR_PERSONAGEM.md` inteiro e `estilos/<
 4. O que só a pessoa pode fazer (aceitar termos, telas de administrador, cliques no Blender e no Studio): explicar um passo por vez.
 5. No fim, conferir de novo e dizer o que funciona e o que falta.
 
+## Imagem de referência
+Se pedirem um prompt para gerar a imagem (ou não tiverem imagem), seguir `docs/prompt-imagem.md`.
+
 ## Regras
 - Português, passos curtos, pergunta de aprovação em parágrafo próprio no fim.
 - Só exportar ou subir ao Studio com aprovação.
